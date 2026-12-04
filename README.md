@@ -14,7 +14,7 @@
 
 Hi! I'm a software developer who enjoys learning and building new things.
 
-안녕하세요! 새로운 것을 배우고 직접 만들어보는 과정을 즐기는 개발자입니다.
+안녕하세요! 저는 새로운 것을 배우고 직접 만들어보는 과정을 즐기는 개발자입니다.
 
 <br>
 
